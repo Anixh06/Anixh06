@@ -129,12 +129,8 @@ Feel free to reach out if you want to collaborate or just chat!
 
 ---  
 
-# <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anixh06&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
-</p>
 
 
----
 
 
 
